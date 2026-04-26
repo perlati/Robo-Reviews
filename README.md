@@ -1,6 +1,22 @@
-# 🤖 RoboReviews - AI Buyer's Guide Generator# Automated-Customer-Reviews
+# Robo-Reviews — AI Buyer's Guide Generator
 
-second-last-project
+Turn thousands of customer reviews into a clear, structured buyer's guide — automatically.
+
+Robo-Reviews processes Amazon product review datasets using local and cloud LLMs to extract
+sentiment, cluster products, and generate ranked recommendation reports complete with pros,
+cons, and a "product to avoid" section.
+
+## Highlights
+- **28,000+ reviews** analyzed across 12+ product categories
+- **Multi-model support**: Ollama Qwen 2.5 7B (recommended), Flan-T5-large, raw Qwen
+- **Gradio UI**: clean interface with styled recommendation cards, no frontend code required
+- **Production-oriented**: Ollama integration delivers 20× speed improvement over raw inference
+
+## Stack
+Python · Gradio · Hugging Face Transformers · Ollama · scikit-learn · pandas
+
+
+# 🤖 RoboReviews - AI Buyer's Guide Generator# Automated-Customer-Reviews
 
 Generate comprehensive, data-driven buyer's guides from customer review data using AI.
 
